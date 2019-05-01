@@ -29,3 +29,10 @@ WIS
 CHA
 -Loot Roll
 -Merchant Prices
+
+HP = (CON * 3 + CON_HP * 2) * LEVEL
+
+### Visibility Radius
+I honestly have no clue how this is gonna work...like for real.
+I want there to be darkness in dungeons but full visibility in town.
+But I also want it to only highlight the first object it touches without obscuring monsters behind other monsters...
